@@ -1,0 +1,12 @@
+Welcome to the TEAHOUSE wiki!
+
+
+SVART TEA MED BERGAMOTTE
+MJÖLK
+SOCKER
+ROSTAT BRÖD
+SMÖR
+ALLERUM OST
+TOMATER
+porridge
+sylt från hallon
